@@ -1,0 +1,12 @@
+employee_Id,employee_name,employee_role,daily_rate,is_boarding
+25001,Rod, Driver ,650, TRUE 
+25002,Edwin, Driver ,650, TRUE 
+25003,Reggy, Driver ,650, TRUE 
+25004,Razel, Senior Helper ,500, FALSE 
+25005,Anthony, Senior Helper ,500, FALSE 
+25006,Boy, Senior Helper ,500, FALSE 
+25007,John, Senior Helper ,500, FALSE 
+25008,Akong, Senior Helper ,500, FALSE 
+25009,Jason, Senior Helper ,500, TRUE 
+25010,Ding, Junior Helper ,450, FALSE 
+25011,Jaime, Junior Helper ,450, FALSE 

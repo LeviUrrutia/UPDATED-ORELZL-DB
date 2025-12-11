@@ -1,0 +1,13 @@
+month,transaction_type,count
+2025-01,collection,44
+2025-01,deliver,45
+2025-02,collection,44
+2025-02,deliver,40
+2025-03,collection,47
+2025-03,deliver,43
+2025-04,collection,38
+2025-04,deliver,34
+2025-05,collection,36
+2025-05,deliver,44
+2025-06,collection,36
+2025-06,deliver,38

@@ -1,0 +1,44 @@
+company_id,company_name,company_type,company_location,zip_code
+20251001,Tripack Philippines Corp.,Client,"Meycauayan, Bulacan",3020
+20251002,Sigma Packaging Corp.,Client,"Taytay, Rizal",1920
+20251003,Cygnus Industries Inc.,Client,"Novaliches, QC",1121
+20251004,Golden Sun Plastic Printing Corp.,Client,"Alarcon, Valenzuela",1440
+20251005,Grand Summit Packaging Corp.,Client,"Balubaran, Valenzuela",1440
+20251006,Keiser Packing Solutions Inc.,Client,"Lawang Bato, Valenzuela",1447
+20251007,Polyflex Packaging Corp.,Client,"Balagtas, Bulacan",3016
+20251008,Rotopack Manufacturing Corp.,Client,"Dulalia, Valenzuela",1443
+20251009,Gilvan Packaging Corp.,Client,"Paso de Blas, Valenzuela",1442
+20251010,Scrap,Client,"Maysan, Valenzuela",1440
+20252001,Wellpack Container Corp.,Supplier,Caloocan,1400
+20252002,Triple Star Packaging Corp.,Supplier,"Cabuyao, Laguna",4025
+20252003,GeneralBox Packaging Solutions,Supplier,"Tatalon, Caloocan",1121
+20252004,Pingkian,Supplier,Quezon City,1116
+20252005,Nappco,Supplier,"Lingunan, Valenzuela",1447
+20252006,Ping ,Supplier,"Canumay West, Valenzuela",1443
+20252007,Armak Packaging Tape,Supplier,Pasay,1300
+20252008,Cosmic,Supplier,"Marilao, Bulacan",3019
+20252009,Takano,Supplier,"Sauyo, Quezon City",1116
+20252010,Mark Schwab,Supplier,"Sauyo, Quezon City",1116
+20252011,Garcia,Supplier,"Marulas, Valenzuela",1440
+20252012,Superior Packaging Corp.,Supplier,"Binan, Laguna",4024
+20252013,Macro Paper Products Inc.,Supplier,"Maysan, Valenzuela",1440
+20252014,PR Go,Supplier,"Gen. T. de Leon, Valenzuela",1442
+20252015,Jerry Maysan,Supplier,"Maysan, Valenzuela",1440
+20252016,Jun Pandayan,Supplier,"Paso de Blas, Valenzuela",1442
+20252017,Globe International,Supplier,Quezon City,1105
+20252018,Valenzuela Packaging Container Corp.,Supplier,"Mapulang Lupa, Valenzuela",1448
+20252019,Tino,Supplier,"Cubao, QC",1109
+20252020,Weng,Supplier,"Cubao, QC",1109
+20252021,Yuseco,Supplier,Manila,1013
+20252022,Qualiplast Manufacturing Corp.,Supplier,Malabon,1470
+20252023,Stafford Paper Corp.,Supplier,"Marilao, Bulacan",3019
+20252024,Adelco,Supplier,"Malinta, Valenzuela",1440
+20252025,Boxfield,Supplier,"Munoz, Quezon City",1105
+20252026,Garef,Supplier,"Pandi, Bulacan",3014
+20252027,Star Paper Corp.,Supplier,"Balintawak, Quezon City",1106
+20252028,Greenstone Packaging Corp.,Supplier,"Sta. Quiteria, Caloocan",1400
+20252029,Consolidated Paper Products Inc.,Supplier,"Canumay East, Valenzuela",1447
+20252030,X-Trade Paper and Packaging Co.,Supplier,"Balintawak, Quezon City",1106
+20252031,Alona,Supplier,"Balintawak, Quezon City",1106
+20252032,Angga,Supplier,"Munoz, Quezon City",1105
+20252033,Central Corrugated Box Corp.,Supplier,"Lingunan, Valenzuela",1446
